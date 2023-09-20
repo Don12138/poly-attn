@@ -1,0 +1,8 @@
+torch>=1.13.0
+torch-geometric>=2.3.0
+numpy>=1.23.0
+networkx>=2.8.0
+# Optional dependencies for SMILES featurization and 2D molecular attention rendering:
+# rdkit>=2022.9.1
+# matplotlib>=3.6.0
+# pandas>=1.5.0
