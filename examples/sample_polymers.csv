@@ -1,0 +1,13 @@
+polymer_name,smiles,polymer_type,notes
+Polyethylene,*CC*,homopolymer,Aliphatic repeat unit
+Polypropylene,*CC(C)*,homopolymer,Branched aliphatic repeat unit
+Polystyrene,*CC(c1ccccc1)*,homopolymer,Aromatic pendant repeat unit
+PMMA,*CC(C)(C(=O)OC)*,homopolymer,Methacrylate ester repeat unit
+PET,*CCOC(=O)c1ccc(C(=O)O*)cc1,homopolymer,Aromatic polyester repeat unit
+PEEK,*Oc1ccc(Oc2ccc(C(=O)c3ccc(*)cc3)cc2)cc1,homopolymer,High-Tg aromatic polyether ketone
+Polysulfone,*Oc1ccc(C(C)(C)c2ccc(Oc3ccc(S(=O)(=O)c4ccc(*)cc4)cc3)cc2)cc1,homopolymer,Sulfone-linked aromatic backbone
+Polyimide_repeat,*Oc1ccc(N2C(=O)c3ccc(Oc4ccc5c(c4)C(=O)N(*)C5=O)cc3C2=O)cc1,homopolymer,Rigid imide-ether repeat unit
+Fluorinated_polyether,*ON(C(F)(F)F)C(F)(F)C(F)(F)ON(C(F)(F)F)C(F)(F)C(*)(F)F,homopolymer,Fluorinated polymer repeat unit
+Aromatic_polyester,*Oc1ccc(C(=O)OCCCCOC(=O)c2ccc(Oc3ccc(C(=O)OCCCCOC(=O)c4ccc(*)cc4)cc3)cc2)cc1,homopolymer,Ester-ether repeat unit
+Donor_Acceptor_Copolymer_1,OB(O)c1cc(F)c(B(O)O)cc1F.COc1cc(Br)cc(Br)c1,copolymer,Two-monomer conjugated copolymer pair
+Donor_Acceptor_Copolymer_2,OB(O)c1cc(F)c(B(O)O)cc1F.Brc1nc(Br)c2ccccc2n1,copolymer,Fluorinated boronic acid + quinoxaline pair
